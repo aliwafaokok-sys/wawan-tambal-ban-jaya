@@ -21,10 +21,10 @@ jobs:
 
       - name: Build file EXE
         run: |
-          pyinstaller --onefile --noconsole --name "NamaAplikasi" main.py
+          pyinstaller --onefile --noconsole --name "wawantambalban" main.py
 
       - name: Upload hasil EXE
-  uses: actions/upload-artifact@v4
-  with:
-    name: wawan-tambal-banjaya-Windows
-    path: dist/*.exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: wawantambalban-Windows
+          path: dist/wawantambalban.exe
