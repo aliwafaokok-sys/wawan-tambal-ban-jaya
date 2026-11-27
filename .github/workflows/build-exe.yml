@@ -24,7 +24,7 @@ jobs:
           pyinstaller --onefile --noconsole --name "NamaAplikasi" main.py
 
       - name: Upload hasil EXE
-        uses: actions/upload-artifact@v4
-        with:
-          name: wawan tambal ban jaya
-          path: wawan tambal banjaya.exe
+  uses: actions/upload-artifact@v4
+  with:
+    name: wawan-tambal-banjaya-Windows
+    path: dist/*.exe
